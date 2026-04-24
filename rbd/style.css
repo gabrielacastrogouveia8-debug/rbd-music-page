@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2b0000, #a80000);
+    color: white;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    display: flex;
+    width: 900px;
+    margin: 50px auto;
+    background: #1a0000;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(255,0,0,0.6);
+}
+
+/* LADO ESQUERDO */
+.lado-esquerdo {
+    width: 40%;
+    padding: 20px;
+    text-align: center;
+    background: #220000;
+}
+
+.capa {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.artista {
+    width: 120px;
+    border-radius: 50%;
+    margin-top: 15px;
+}
+
+h1 {
+    color: #ff4d4d;
+}
+
+.info {
+    margin: 10px 0;
+}
+
+.bio {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+/* LADO DIREITO */
+.lado-direito {
+    width: 60%;
+    padding: 20px;
+}
+
+h2 {
+    color: #ff4d4d;
+}
+
+/* LISTA DE MÚSICAS */
+.musica {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #330000;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.musica:hover {
+    background: #550000;
+    transform: scale(1.02);
+}
+
+/* BOTÃO PLAY */
+button {
+    background: red;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff3333;
+    transform: scale(1.2);
+}
